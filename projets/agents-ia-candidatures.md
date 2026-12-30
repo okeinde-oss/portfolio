@@ -22,10 +22,10 @@ flowchart LR
     V2 -- Oui --> E(("J'envoie"))
 ```
 
-Un coach prépare ensuite les entretiens. L'équipe compte sept agents. Deux d'entre eux, la recherche d'entreprise et le suivi, sont encore en réglage.
+L'équipe compte un manager et sept agents spécialisés. En plus de ceux du schéma, un agent cherche les offres, un autre se renseigne sur l'entreprise et un troisième tient le tableau de suivi. Le dernier, un coach d'entretien, est configuré mais n'a pas encore servi.
 
 ## Mes choix
 
 - Aucun message ne part sans mon accord. Je valide deux fois : avant de postuler, puis avant l'envoi.
-- Tous les agents partent du même profil de référence, et le relecteur vérifie que chaque affirmation y figure. C'est ma protection contre les expériences inventées.
+- Tous les agents partent du même profil de référence, et le relecteur vérifie que chaque affirmation y figure. C'est ma protection contre les expériences inventées. Il a déjà fait retirer d'un CV un chiffre qui n'était pas dans le profil.
 - Le modèle dépend de la tâche : un modèle plus léger pour piloter et analyser, un plus puissant pour rédiger et critiquer.
